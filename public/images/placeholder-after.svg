@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750" role="img" aria-label="Depois">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D8B69F"/>
+      <stop offset="100%" stop-color="#EFE0D8"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#g)"/>
+  <g fill="none" stroke="#9C7164" stroke-opacity="0.28" stroke-width="1.2">
+    <circle cx="468" cy="180" r="132"/>
+    <circle cx="120" cy="585" r="180"/>
+    <path d="M0 465 Q 180 330 372 450 T 600 375"/>
+  </g>
+  <text x="50%" y="50%" text-anchor="middle" font-family="Georgia, serif" font-size="45" fill="#7C574C" fill-opacity="0.75">Depois</text>
+  <text x="50%" y="426" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="2" fill="#9C7164" fill-opacity="0.7">IMAGEM PLACEHOLDER</text>
+</svg>

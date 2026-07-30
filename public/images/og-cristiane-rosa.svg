@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Cristiane Rosa">
+  <defs><linearGradient id="og" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FDFAF7"/><stop offset="100%" stop-color="#EFE0D8"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#og)"/>
+  <g fill="none" stroke="#9C7164" stroke-opacity="0.22" stroke-width="1.4">
+    <circle cx="980" cy="140" r="180"/><circle cx="180" cy="520" r="220"/>
+  </g>
+  <text x="600" y="286" text-anchor="middle" font-family="Georgia, serif" font-size="76" fill="#4B342C">Cristiane Rosa</text>
+  <line x1="420" y1="330" x2="780" y2="330" stroke="#B08D6A" stroke-width="1.5"/>
+  <text x="600" y="374" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="22" letter-spacing="8" fill="#9C7164">ESTETICA AVANCADA E COSMETOLOGIA</text>
+  <text x="600" y="440" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#6B5248">Protocolos personalizados e acompanhamento profissional</text>
+</svg>

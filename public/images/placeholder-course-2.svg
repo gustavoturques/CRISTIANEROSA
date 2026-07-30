@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Cosmetologia na Prática">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F1EA"/>
+      <stop offset="100%" stop-color="#EFE0D8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g)"/>
+  <g fill="none" stroke="#9C7164" stroke-opacity="0.28" stroke-width="1.2">
+    <circle cx="624" cy="108" r="99"/>
+    <circle cx="160" cy="351" r="135"/>
+    <path d="M0 279 Q 240 198 496 270 T 800 225"/>
+  </g>
+  <text x="50%" y="50%" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#7C574C" fill-opacity="0.75">Cosmetologia na Prática</text>
+  <text x="50%" y="263.25" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="17" letter-spacing="2" fill="#9C7164" fill-opacity="0.7">IMAGEM PLACEHOLDER</text>
+</svg>

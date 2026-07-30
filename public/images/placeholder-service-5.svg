@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Protocolos corporais">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1E8DF"/>
+      <stop offset="100%" stop-color="#EFE0D8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <g fill="none" stroke="#9C7164" stroke-opacity="0.28" stroke-width="1.2">
+    <circle cx="624" cy="120" r="110"/>
+    <circle cx="160" cy="390" r="150"/>
+    <path d="M0 310 Q 240 220 496 300 T 800 250"/>
+  </g>
+  <text x="50%" y="50%" text-anchor="middle" font-family="Georgia, serif" font-size="38" fill="#7C574C" fill-opacity="0.75">Protocolos corporais</text>
+  <text x="50%" y="292.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="19" letter-spacing="2" fill="#9C7164" fill-opacity="0.7">IMAGEM PLACEHOLDER</text>
+</svg>

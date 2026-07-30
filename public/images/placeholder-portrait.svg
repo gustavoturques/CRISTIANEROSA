@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" width="900" height="1125" role="img" aria-label="Retrato profissional">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1E8DF"/>
+      <stop offset="100%" stop-color="#E4D3C6"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1125" fill="url(#g)"/>
+  <g fill="none" stroke="#9C7164" stroke-opacity="0.28" stroke-width="1.2">
+    <circle cx="702" cy="270" r="198"/>
+    <circle cx="180" cy="877.5" r="270"/>
+    <path d="M0 697.5 Q 270 495 558 675 T 900 562.5"/>
+  </g>
+  <text x="50%" y="50%" text-anchor="middle" font-family="Georgia, serif" font-size="68" fill="#7C574C" fill-opacity="0.75">Retrato profissional</text>
+  <text x="50%" y="639" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="34" letter-spacing="2" fill="#9C7164" fill-opacity="0.7">IMAGEM PLACEHOLDER</text>
+</svg>

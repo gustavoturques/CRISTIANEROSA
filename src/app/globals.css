@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --header-height: 4.5rem;
+    --mobile-bar-height: 4.5rem;
+  }
+
+  * {
+    @apply border-linen;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    /* Compensa o header fixo ao navegar por âncoras. */
+    scroll-padding-top: calc(var(--header-height) + 1.5rem);
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-porcelain text-umber font-sans antialiased;
+    /* Evita que a barra fixa do mobile cubra o final do conteúdo. */
+    padding-bottom: env(safe-area-inset-bottom);
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-serif font-normal text-umber-deep;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  /* Foco visível e consistente em todo o site. */
+  :focus-visible {
+    @apply outline-none ring-2 ring-champagne ring-offset-2 ring-offset-porcelain rounded-sm;
+  }
+
+  ::selection {
+    @apply bg-blush text-umber-deep;
+  }
+
+  /* Tipografia dos campos: 16px evita zoom automático no iOS. */
+  input,
+  select,
+  textarea {
+    font-size: 16px;
+  }
+}
+
+@layer components {
+  .eyebrow {
+    @apply font-sans text-[0.7rem] font-medium uppercase tracking-eyebrow text-taupe;
+  }
+
+  .lead {
+    @apply text-base leading-relaxed text-umber-soft sm:text-lg;
+  }
+
+  .surface-card {
+    @apply rounded-card border border-linen bg-white/70 shadow-soft;
+  }
+
+  .hairline {
+    @apply h-px w-full bg-gradient-to-r from-transparent via-sand to-transparent;
+  }
+
+  /* Área mínima de toque de 44px exigida no mobile. */
+  .touch-target {
+    @apply min-h-[44px] min-w-[44px];
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Divisor curvo suave usado entre seções. */
+  .curve-top {
+    border-top-left-radius: 50% 3rem;
+    border-top-right-radius: 50% 3rem;
+  }
+
+  .curve-bottom {
+    border-bottom-left-radius: 50% 3rem;
+    border-bottom-right-radius: 50% 3rem;
+  }
+}
+
+/* Respeita a preferência do sistema por menos movimento. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
